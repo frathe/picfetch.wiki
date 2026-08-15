@@ -1,4 +1,4 @@
-# Image Drop — Benutzerhandbuch
+# Image Drop - Benutzerhandbuch
 
 Version 0.1.2
 
